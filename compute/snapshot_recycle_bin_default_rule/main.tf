@@ -15,7 +15,7 @@
  */
 
 
-# [START compute_snapshot_recycle_bin_set_default_rule ]
+# [START compute_snapshot_recycle_bin_set_default_rule]
 
 resource "google_compute_snapshot_recycle_bin_policy" "default" {
 
@@ -31,6 +31,6 @@ resource "google_compute_snapshot_recycle_bin_policy" "default" {
   }
 }
 
-# [END compute_snapshot_recycle_bin_set_default_rule ]
+# [END compute_snapshot_recycle_bin_set_default_rule]
 
 
