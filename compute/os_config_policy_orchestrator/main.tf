@@ -51,9 +51,9 @@ resource "google_project_iam_member" "osconfig" {
 # Generating the osconfig.googleapis.com service identity also creates the
 # secondary gcp-sa-osconfig-rollout service agent, which is not exposed on .member.
 resource "google_project_iam_member" "osconfig_rollout" {
-  project = data.google_project.project.project_id
-  role    = "roles/osconfig.rolloutServiceAgent"
-  member  = "serviceAccount:service-${data.google_project.project.number}@gcp-sa-osconfig-rollout.iam.gserviceaccount.com"
+  project    = data.google_project.project.project_id
+  role       = "roles/osconfig.rolloutServiceAgent"
+  member     = "serviceAccount:service-${data.google_project.project.number}@gcp-sa-osconfig-rollout.iam.gserviceaccount.com"
   depends_on = [google_project_service_identity.osconfig]
 }
 resource "google_project_iam_member" "progressiverollout" {
